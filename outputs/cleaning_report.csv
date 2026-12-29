@@ -1,0 +1,8 @@
+check,count
+missing_values,0
+duplicate_rows,0
+duplicate_ids,0
+invalid_age,0
+invalid_credit_score,0
+negative_balance,0
+zero_balance,3617
